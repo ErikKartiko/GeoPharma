@@ -36,10 +36,13 @@ export function GameProvider({ children }: { children: ReactNode }) {
   const stateRef = useRef<PlayerState>(state);
 
   useEffect(() => {
-    const loaded = loadState();
-    stateRef.current = loaded;
-    setState(loaded);
-    setReady(true);
+    const timeout = window.setTimeout(() => {
+      const loaded = loadState();
+      stateRef.current = loaded;
+      setState(loaded);
+      setReady(true);
+    }, 0);
+    return () => window.clearTimeout(timeout);
   }, []);
 
   const commit = useCallback((next: PlayerState) => {

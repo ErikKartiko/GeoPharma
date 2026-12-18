@@ -1,0 +1,125 @@
+[
+  {
+    "route": "/missions/[id]",
+    "firstLoadUncompressedJsBytes": 534401,
+    "firstLoadChunkPaths": [
+      ".next/static/chunks/2tb-dfilh9oj1.js",
+      ".next/static/chunks/27re-3-_5xmz3.js",
+      ".next/static/chunks/1p5nz6mdnq7xb.js",
+      ".next/static/chunks/3y705tc4v-41-.js",
+      ".next/static/chunks/2rv5jvl35qh22.js",
+      ".next/static/chunks/39_j1bdzreq0m.js",
+      ".next/static/chunks/2c7fqfns8tiv2.js",
+      ".next/static/chunks/turbopack-077hmtqrhcoji.js"
+    ]
+  },
+  {
+    "route": "/dashboard",
+    "firstLoadUncompressedJsBytes": 528927,
+    "firstLoadChunkPaths": [
+      ".next/static/chunks/2tb-dfilh9oj1.js",
+      ".next/static/chunks/27re-3-_5xmz3.js",
+      ".next/static/chunks/2kisg3ep8g9aa.js",
+      ".next/static/chunks/3y705tc4v-41-.js",
+      ".next/static/chunks/2rv5jvl35qh22.js",
+      ".next/static/chunks/39_j1bdzreq0m.js",
+      ".next/static/chunks/2c7fqfns8tiv2.js",
+      ".next/static/chunks/turbopack-077hmtqrhcoji.js"
+    ]
+  },
+  {
+    "route": "/map",
+    "firstLoadUncompressedJsBytes": 519903,
+    "firstLoadChunkPaths": [
+      ".next/static/chunks/2tb-dfilh9oj1.js",
+      ".next/static/chunks/27re-3-_5xmz3.js",
+      ".next/static/chunks/1hyj3e4_r61ci.js",
+      ".next/static/chunks/3y705tc4v-41-.js",
+      ".next/static/chunks/2rv5jvl35qh22.js",
+      ".next/static/chunks/39_j1bdzreq0m.js",
+      ".next/static/chunks/2c7fqfns8tiv2.js",
+      ".next/static/chunks/turbopack-077hmtqrhcoji.js"
+    ]
+  },
+  {
+    "route": "/results",
+    "firstLoadUncompressedJsBytes": 519744,
+    "firstLoadChunkPaths": [
+      ".next/static/chunks/2tb-dfilh9oj1.js",
+      ".next/static/chunks/27re-3-_5xmz3.js",
+      ".next/static/chunks/16ci4mqe1gl6v.js",
+      ".next/static/chunks/3y705tc4v-41-.js",
+      ".next/static/chunks/2rv5jvl35qh22.js",
+      ".next/static/chunks/39_j1bdzreq0m.js",
+      ".next/static/chunks/2c7fqfns8tiv2.js",
+      ".next/static/chunks/turbopack-077hmtqrhcoji.js"
+    ]
+  },
+  {
+    "route": "/achievements",
+    "firstLoadUncompressedJsBytes": 516603,
+    "firstLoadChunkPaths": [
+      ".next/static/chunks/2tb-dfilh9oj1.js",
+      ".next/static/chunks/27re-3-_5xmz3.js",
+      ".next/static/chunks/3lzm5f69q9cw3.js",
+      ".next/static/chunks/3y705tc4v-41-.js",
+      ".next/static/chunks/2rv5jvl35qh22.js",
+      ".next/static/chunks/39_j1bdzreq0m.js",
+      ".next/static/chunks/2c7fqfns8tiv2.js",
+      ".next/static/chunks/turbopack-077hmtqrhcoji.js"
+    ]
+  },
+  {
+    "route": "/missions",
+    "firstLoadUncompressedJsBytes": 516150,
+    "firstLoadChunkPaths": [
+      ".next/static/chunks/2tb-dfilh9oj1.js",
+      ".next/static/chunks/27re-3-_5xmz3.js",
+      ".next/static/chunks/0lh7kp5g0zm8o.js",
+      ".next/static/chunks/3y705tc4v-41-.js",
+      ".next/static/chunks/2rv5jvl35qh22.js",
+      ".next/static/chunks/39_j1bdzreq0m.js",
+      ".next/static/chunks/2c7fqfns8tiv2.js",
+      ".next/static/chunks/turbopack-077hmtqrhcoji.js"
+    ]
+  },
+  {
+    "route": "/",
+    "firstLoadUncompressedJsBytes": 513307,
+    "firstLoadChunkPaths": [
+      ".next/static/chunks/2tb-dfilh9oj1.js",
+      ".next/static/chunks/27re-3-_5xmz3.js",
+      ".next/static/chunks/3y705tc4v-41-.js",
+      ".next/static/chunks/2rv5jvl35qh22.js",
+      ".next/static/chunks/39_j1bdzreq0m.js",
+      ".next/static/chunks/2c7fqfns8tiv2.js",
+      ".next/static/chunks/turbopack-077hmtqrhcoji.js"
+    ]
+  },
+  {
+    "route": "/_not-found",
+    "firstLoadUncompressedJsBytes": 513307,
+    "firstLoadChunkPaths": [
+      ".next/static/chunks/2tb-dfilh9oj1.js",
+      ".next/static/chunks/27re-3-_5xmz3.js",
+      ".next/static/chunks/3y705tc4v-41-.js",
+      ".next/static/chunks/2rv5jvl35qh22.js",
+      ".next/static/chunks/39_j1bdzreq0m.js",
+      ".next/static/chunks/2c7fqfns8tiv2.js",
+      ".next/static/chunks/turbopack-077hmtqrhcoji.js"
+    ]
+  },
+  {
+    "route": "/about",
+    "firstLoadUncompressedJsBytes": 513307,
+    "firstLoadChunkPaths": [
+      ".next/static/chunks/2tb-dfilh9oj1.js",
+      ".next/static/chunks/27re-3-_5xmz3.js",
+      ".next/static/chunks/3y705tc4v-41-.js",
+      ".next/static/chunks/2rv5jvl35qh22.js",
+      ".next/static/chunks/39_j1bdzreq0m.js",
+      ".next/static/chunks/2c7fqfns8tiv2.js",
+      ".next/static/chunks/turbopack-077hmtqrhcoji.js"
+    ]
+  }
+]

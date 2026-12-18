@@ -1,0 +1,13 @@
+{
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/about/page": "/about",
+  "/achievements/page": "/achievements",
+  "/api/health/route": "/api/health",
+  "/dashboard/page": "/dashboard",
+  "/map/page": "/map",
+  "/missions/[id]/page": "/missions/[id]",
+  "/missions/page": "/missions",
+  "/page": "/",
+  "/results/page": "/results"
+}

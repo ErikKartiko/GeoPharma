@@ -1,0 +1,39 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/missions/layout,_N_T_/missions/[id]/layout,_N_T_/missions/[id]/page,_N_T_/missions/apotek"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/missions/$d$id/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 64,
+    "slots": {
+      "children": {
+        "hints": 96,
+        "slots": {
+          "children": {
+            "hints": 96,
+            "slots": {
+              "children": {
+                "hints": 160,
+                "slots": null
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/3da7ee0b4e8225e12b1d9781a7769ff1ce173e9a61b59e4532ae616e3fde96fb/$/missions/apotek",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/missions/[id]/page"
+    },
+    "isFallback": false
+  }
+}
