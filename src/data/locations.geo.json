@@ -1,0 +1,81 @@
+{
+  "type": "FeatureCollection",
+  "name": "geopharma-quest-simulation-locations",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "rumah",
+        "name": "Rumah — Penyimpanan Obat",
+        "shortName": "Rumah",
+        "category": "Keamanan Obat di Rumah",
+        "description": "Titik simulasi rumah tinggal tempat Anda memeriksa cara penyimpanan obat keluarga agar tetap aman, stabil, dan efektif.",
+        "emoji": "🏠",
+        "color": "#f59e0b",
+        "area": "Simulasi — Jember bagian timur",
+        "simulation": true
+      },
+      "geometry": { "type": "Point", "coordinates": [113.7003, -8.1722] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "apotek",
+        "name": "Apotek — Penggunaan Obat yang Benar",
+        "shortName": "Apotek",
+        "category": "Penggunaan Obat Rasional",
+        "description": "Titik simulasi apotek tempat pasien membeli obat bebas dan perlu memahami aturan pakai, zat aktif, serta peringatan pada label.",
+        "emoji": "💊",
+        "color": "#0d9488",
+        "area": "Simulasi — pusat kota Jember",
+        "simulation": true
+      },
+      "geometry": { "type": "Point", "coordinates": [113.672, -8.179] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "puskesmas",
+        "name": "Puskesmas — Penggunaan Antibiotik",
+        "shortName": "Puskesmas",
+        "category": "Kewaspadaan Antibiotik",
+        "description": "Titik simulasi fasilitas pelayanan kesehatan primer tempat Anda mempelajari penggunaan antibiotik yang tepat dan resistensi antimikroba.",
+        "emoji": "🏥",
+        "color": "#e11d48",
+        "area": "Simulasi — Jember bagian utara",
+        "simulation": true
+      },
+      "geometry": { "type": "Point", "coordinates": [113.659, -8.159] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "sekolah",
+        "name": "Sekolah — Swamedikasi",
+        "shortName": "Sekolah",
+        "category": "Swamedikasi yang Bertanggung Jawab",
+        "description": "Titik simulasi lingkungan sekolah tempat seorang pelajar mengalami keluhan ringan dan harus memilih obat bebas secara bertanggung jawab.",
+        "emoji": "🏫",
+        "color": "#4f46e5",
+        "area": "Simulasi — Jember bagian tenggara",
+        "simulation": true
+      },
+      "geometry": { "type": "Point", "coordinates": [113.689, -8.195] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "masyarakat",
+        "name": "Lingkungan Masyarakat — Literasi Obat",
+        "shortName": "Masyarakat",
+        "category": "Literasi Informasi Obat",
+        "description": "Titik simulasi lingkungan permukiman tempat informasi kesehatan beredar lewat media sosial dan perlu dinilai secara kritis.",
+        "emoji": "👥",
+        "color": "#0284c7",
+        "area": "Simulasi — Jember bagian barat daya",
+        "simulation": true
+      },
+      "geometry": { "type": "Point", "coordinates": [113.656, -8.201] }
+    }
+  ]
+}
